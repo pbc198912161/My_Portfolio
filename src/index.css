@@ -1,0 +1,64 @@
+/* ================================
+   Global CSS — P Bharath Chowdary Portfolio
+   React + Vite + Framer Motion
+================================ */
+
+:root {
+  --bg:        #080810;
+  --bg2:       #0d0d18;
+  --bg3:       #12121f;
+  --card:      #14141e;
+  --card2:     #1a1a28;
+  --border:    rgba(255,255,255,0.06);
+  --accent:    #7c3aed;
+  --accent2:   #a855f7;
+  --glow:      rgba(168,85,247,0.15);
+  --cyan:      #22d3ee;
+  --green:     #4ade80;
+  --yellow:    #fbbf24;
+  --red:       #f87171;
+  --text:      #f0f0f8;
+  --muted:     #6b7280;
+  --radius:    14px;
+  --font-head: 'Poppins', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+a {
+  color: var(--accent2);
+  text-decoration: none;
+  transition: color 0.25s;
+}
+
+a:hover { color: var(--cyan); }
+
+ul { list-style: none; }
+
+img { max-width: 100%; display: block; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 10px; }
+
+/* Selection */
+::selection { background: rgba(168,85,247,0.3); color: #fff; }
