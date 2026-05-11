@@ -23,7 +23,7 @@ const PROJECTS = [
     title: 'Personal Portfolio Website',
     desc: 'This portfolio itself — a responsive, dynamic personal site with smooth scroll, typing animations, and dark theme. Deployed on Netlify.',
     tech: ['HTML5', 'CSS3', 'JavaScript'],
-    href: 'https://github.com/pbc198912161',
+    href: 'https://github.com/pbc198912161/My_Portfolio.git',
   },
   {
     tag: 'JS · API',
